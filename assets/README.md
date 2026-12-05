@@ -1,15 +1,23 @@
 # Claus-Bot Assets
 
-Media files are hosted separately on Hugging Face (link coming soon).
+Media files hosted on Hugging Face.
+
+## Download
+```bash
+huggingface-cli download M5-Dev/Claus-Bot-Assets \
+  --repo-type dataset \
+  --local-dir ./assets
+```
 
 ## Structure
-After downloading, place files as follows:
+```
 assets/
-├── audio/     ← mp3, mp4, wav files
-├── img/       ← jpg, png, webp, gif files  
+├── audio/     ← mp3, mp4 files
+├── img/       ← jpg, png, webp, gif files
 ├── fonts/     ← ttf, otf, woff files
 └── docs/      ← pdf files
+```
 
 ## Missing assets
-44 audio/media references exist in plugins but were not in the original source.
-These will be available in the Hugging Face bundle.
+44 audio/media references exist in plugins but were absent
+from the original source archives.
