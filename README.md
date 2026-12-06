@@ -6,6 +6,11 @@
 Based on original work by Noureddine Ouafy
 - YouTube: youtube.com/@noureddineouafy2
 
+## Dependencies
+Some plugins fetch media from 
+[TheMystic-Bot-MD](https://github.com/BrunoSobrino/TheMystic-Bot-MD) — 
+credit to BrunoSobrino.
+
 
 ## Language
 This bot is in Arabic by default.
