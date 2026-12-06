@@ -8,10 +8,10 @@ const handler = async (m, {conn, usedPrefix, text}) => {
   if (!effects.includes(effect)) {
     throw `
 *_✳️ قـسم الفتر ✳️_*
-*👉 Use:* ${usedPrefix}stickermaker (efecto) 
+*👉 الاستخدام:* ${usedPrefix}stickermaker (efecto) 
 - ورد على صورة
-*✅ Ejemplo:* ${usedPrefix}stickermaker jail
-*List Effect:*
+*✅ مثال:* ${usedPrefix}stickermaker jail
+*قائمة الفلاتر:*
 ${effects.map((effect) => `_> ${effect}_`).join('\n')}
 `.trim();
   }
