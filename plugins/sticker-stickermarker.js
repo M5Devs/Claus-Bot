@@ -9,7 +9,7 @@ const handler = async (m, {conn, usedPrefix, text}) => {
     throw `
 *_✳️ قـسم الفتر ✳️_*
 *👉 Use:* ${usedPrefix}stickermaker (efecto) 
-- Y responda a una imagen
+- ورد على صورة
 *✅ Ejemplo:* ${usedPrefix}stickermaker jail
 *List Effect:*
 ${effects.map((effect) => `_> ${effect}_`).join('\n')}
@@ -17,8 +17,8 @@ ${effects.map((effect) => `_> ${effect}_`).join('\n')}
   }
   const q = m.quoted ? m.quoted : m;
   const mime = (q.msg || q).mimetype || '';
-  if (!mime) throw '*_🔰 No se encontro la imagen_*\n\n*_✅ Responda a una imagen_*';
-  if (!/image\/(jpe?g|png)/.test(mime)) throw `*_⚠️ Formato no admitido_*\n\n*_👉🏻 Responda a una imagen_*`;
+  if (!mime) throw '*_🔰 مش لاقي الصورة_*\n\n*_✅ رد على صورة_*';
+  if (!/image\/(jpe?g|png)/.test(mime)) throw `*_⚠️ صيغة مش متدعومة_*\n\n*_👉🏻 رد على صورة_*`;
   const img = await q.download();
   const url = await uploadImage(img);
   const apiUrl = global.API('https://some-random-api.com/canvas/', encodeURIComponent(effect), {
@@ -28,7 +28,7 @@ ${effects.map((effect) => `_> ${effect}_`).join('\n')}
     const stiker = await sticker(null, apiUrl, global.packname, global.author);
     conn.sendFile(m.chat, stiker, null, {asSticker: true});
   } catch (e) {
-    m.reply('*_⚠️ Ocurrió un error al hacer la conversión a sticker_*\n\n*_✳️ Enviando imagen en su lugar..._*');
+    m.reply('*_⚠️ حصل خطأ في التحويل_*\n\n*_✳️ بيبعت الصورة بدلاً منه..._*');
     await conn.sendFile(m.chat, apiUrl, 'image.png', null, m);
   }
 };
