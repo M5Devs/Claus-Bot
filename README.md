@@ -20,7 +20,7 @@ Want another language? Fork it and use this prompt with any AI assistant:
 
 ## Assets
 Media files (mp3, images) are hosted separately on Hugging Face:
-[Link coming soon]
+https://huggingface.co/datasets/M5-Dev/Claus-Bot-Assets
 Download and place them in the /assets folder before running.
 
 
